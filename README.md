@@ -1,17 +1,53 @@
-# green_steps
+# GreenSteps 🌱
 
-A new Flutter project.
+GreenSteps is a Flutter-based mobile application that promotes eco-friendly transportation by tracking travel activity, estimating CO₂ impact, and rewarding sustainable travel choices with eco-points.
 
-## Getting Started
+## 📱 Features
 
-This project is a starting point for a Flutter application.
+- 🚶 Automatic travel-mode detection using GPS
+- 🌍 CO₂ saved/consumed tracking
+- ⭐ Eco-points for sustainable travel
+- 👣 Footstep counting and distance tracking
+- 📊 Activity history
+- 💡 Personalized eco-friendly tips
+- 👤 Multiple user profiles
+- 💾 Local data storage
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Flutter**
+- **Dart**
+- **Geolocator** – GPS and location tracking
+- **SharedPreferences** – Local data storage
+- **Permission Handler** – Runtime permissions
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## ⚙️ How It Works
+
+GreenSteps uses smartphone GPS data to identify the user's movement based on speed:
+
+| Speed | Activity |
+|---|---|
+| < 1 km/h | Stationary |
+| 1–6 km/h | Walking |
+| 6–60 km/h | Public Transport |
+| > 60 km/h | Vehicle |
+
+The application tracks travel distance and calculates eco-points and CO₂ impact based on the detected activity.
+
+## ⭐ Eco-Points
+
+Eco-points are calculated based on sustainable travel:
+
+**Points = (Walking Distance × 10) + (Public Transport Distance × 3)**
+
+This encourages users to choose more environmentally friendly transportation options.
+
+## 🌱 CO₂ Tracking
+
+The application estimates CO₂ savings from sustainable transportation and tracks the environmental impact of travel activity.
+
+## 📂 Project Structure
+
+```text
+lib/
+ └── main.dart
