@@ -1,5 +1,5 @@
 name: green_steps
-description: "A new Flutter project."
+description: "description: "A Flutter-based eco-friendly travel tracker that uses GPS to track transportation, CO2 impact, and eco-points.""
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
